@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read2Recall – Learn Smarter. Remember Better.</title>
+
+    <!-- Google Font: Inter for clean, modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous"
+    >
+
+    <!-- Custom Stylesheet (relative path for XAMPP localhost) -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ==================== Navigation Bar ==================== -->
+    <header>
+        <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-light fixed-top custom-navbar">
+            <div class="container">
+                <!-- Brand Logo & Name -->
+                <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+                    <span class="brand-icon d-inline-flex align-items-center justify-content-center" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                        </svg>
+                    </span>
+                    <span class="brand-text">Read2<span class="text-purple">Recall</span></span>
+                </a>
+
+                <!-- Mobile Hamburger Toggle -->
+                <button
+                    class="navbar-toggler border-0"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#hero">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#how-it-works">How It Works</a>
+                        </li>
+                        <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+                            <a href="login.html" class="nav-link fw-semibold">
+                                Login
+                            </a>
+                        </li>
+                        <li class="nav-item mt-2 mt-lg-0 ms-lg-1">
+                            <a href="register.html" class="btn btn-outline-navy btn-sm px-3 py-2">
+                                Create Account
+                            </a>
+                        </li>
+                        <li class="nav-item mt-2 mt-lg-0 ms-lg-1">
+                            <button type="button" class="btn btn-primary-custom btn-sm px-3 py-2" data-bs-toggle="modal" data-bs-target="#startLearningModal">
+                                Start Learning
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== Hero Section ==================== -->
+        <section id="hero" class="hero-section d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <!-- Left Column: Headline, Description, CTA Buttons -->
+                    <div class="col-lg-6">
+                        <span class="hero-badge d-inline-flex align-items-center gap-2 mb-3">
+                            <span class="badge-dot"></span>
+                            AI-Powered Gamified Active Recall
+                        </span>
+
+                        <h1 class="hero-title mb-3">
+                            Learn Smarter. <span class="text-gradient">Remember Better.</span>
+                        </h1>
+
+                        <p class="hero-description mb-4">
+                            Read2Recall transforms your static study documents, lecture notes, and PDFs into interactive learning experiences. Master complex topics faster with AI-generated learning maps, active recall challenges, instant feedback, and motivating progress tracking.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3">
+                            <button
+                                type="button"
+                                class="btn btn-primary-custom btn-lg px-4"
+                                data-bs-toggle="modal"
+                                data-bs-target="#startLearningModal"
+                            >
+                                Start Learning
+                            </button>
+                            <a href="#features" class="btn btn-outline-navy btn-lg px-4">
+                                Explore Features
+                            </a>
+                        </div>
+                        <p class="mt-3 mb-0 small text-muted">
+                            New to Read2Recall?
+                            <a href="register.html" class="fw-semibold text-purple text-decoration-none">Create your account &rarr;</a>
+                            <span class="mx-2">&bull;</span>
+                            Already registered?
+                            <a href="login.html" class="fw-semibold text-navy text-decoration-none">Log in</a>
+                        </p>
+
+                        <!-- Quick Highlights -->
+                        <div class="hero-highlights d-flex flex-wrap gap-4 mt-4 pt-2">
+                            <div class="highlight-item">
+                                <strong>Structured Maps</strong>
+                                <span>Visual concept breakdown</span>
+                            </div>
+                            <div class="highlight-item">
+                                <strong>Active Recall</strong>
+                                <span>Retention-focused practice</span>
+                            </div>
+                            <div class="highlight-item">
+                                <strong>Gamified XP</strong>
+                                <span>Streaks &amp; mastery levels</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Clean Interactive Learning Preview Card -->
+                    <div class="col-lg-6">
+                        <div class="preview-card p-4">
+                            <div class="d-flex justify-content-between align-items-center pb-3 mb-3 border-bottom">
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="preview-pill">Active Recall Mode</span>
+                                </div>
+                                <span class="xp-badge">Streak: 7 Days &bull; 420 XP</span>
+                            </div>
+
+                            <!-- Simulated Learning Map Node -->
+                            <div class="preview-block mb-3">
+                                <div class="preview-label">Learning Map &bull; Topic 2 of 5</div>
+                                <div class="fw-semibold text-navy">Data Structures: Binary Search Trees</div>
+                                <div class="progress mt-2" style="height: 8px;" role="progressbar" aria-label="Topic mastery progress" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar preview-progress-bar" style="width: 72%;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Simulated Active Recall Prompt -->
+                            <div class="preview-question p-3 rounded-3 mb-3">
+                                <div class="preview-label mb-1">Recall Challenge</div>
+                                <p class="mb-2 fw-medium text-navy">
+                                    What is the average time complexity for searching an element in a balanced Binary Search Tree?
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="answer-chip">O(1)</span>
+                                    <span class="answer-chip answer-chip-active">O(log n)</span>
+                                    <span class="answer-chip">O(n)</span>
+                                </div>
+                            </div>
+
+                            <!-- Simulated AI Feedback Bar -->
+                            <div class="preview-feedback d-flex align-items-start gap-2 p-3 rounded-3">
+                                <span class="feedback-check" aria-hidden="true">&#10003;</span>
+                                <div>
+                                    <div class="fw-semibold text-navy small">AI Evaluation: Great Recall!</div>
+                                    <div class="text-muted small">
+                                        Each comparison halves the remaining search space, keeping lookups logarithmic.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== Features Section ==================== -->
+        <section id="features" class="section-padding bg-surface">
+            <div class="container">
+                <div class="section-header text-center mx-auto mb-5">
+                    <span class="section-tag">Core Capabilities</span>
+                    <h2 class="section-title mt-2">Everything You Need for Deep Retention</h2>
+                    <p class="section-subtitle">
+                        Built to turn passive reading into active, measurable, and enjoyable learning sessions.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Feature 1: AI Document Processing -->
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card h-100 p-4">
+                            <div class="feature-icon mb-3" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">AI Document Processing</h3>
+                            <p class="feature-text mb-0">
+                                Upload study notes, handouts, or textbooks and let AI automatically extract key concepts, definitions, and core ideas.
+                            </p>
+                        </article>
+                    </div>
+
+                    <!-- Feature 2: Smart Learning Maps -->
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card h-100 p-4">
+                            <div class="feature-icon mb-3" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="5" r="3"></circle>
+                                    <circle cx="5" cy="19" r="3"></circle>
+                                    <circle cx="19" cy="19" r="3"></circle>
+                                    <line x1="10.5" y1="7.5" x2="6.5" y2="16.5"></line>
+                                    <line x1="13.5" y1="7.5" x2="17.5" y2="16.5"></line>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Smart Learning Maps</h3>
+                            <p class="feature-text mb-0">
+                                Visualize dense study material as organized, bite-sized topic nodes so you always see how concepts connect together.
+                            </p>
+                        </article>
+                    </div>
+
+                    <!-- Feature 3: Active Recall -->
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card h-100 p-4">
+                            <div class="feature-icon mb-3" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Active Recall</h3>
+                            <p class="feature-text mb-0">
+                                Strengthen long-term memory by actively retrieving answers through targeted questions instead of passively re-reading pages.
+                            </p>
+                        </article>
+                    </div>
+
+                    <!-- Feature 4: AI Answer Evaluation -->
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card h-100 p-4">
+                            <div class="feature-icon mb-3" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">AI Answer Evaluation</h3>
+                            <p class="feature-text mb-0">
+                                Receive instant, constructive feedback on your written or selected answers, highlighting what you nailed and what to refine.
+                            </p>
+                        </article>
+                    </div>
+
+                    <!-- Feature 5: Personalized Revision -->
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card h-100 p-4">
+                            <div class="feature-icon mb-3" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="23 4 23 10 17 10"></polyline>
+                                    <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Personalized Revision</h3>
+                            <p class="feature-text mb-0">
+                                Focus your study time where it matters most with tailored review queues built around your weaker topics and past scores.
+                            </p>
+                        </article>
+                    </div>
+
+                    <!-- Feature 6: Gamified Learning -->
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card h-100 p-4">
+                            <div class="feature-icon mb-3" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                                    <path d="M4 22h16"></path>
+                                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Gamified Learning</h3>
+                            <p class="feature-text mb-0">
+                                Stay motivated every day with experience points, study streaks, achievement milestones, and topic mastery levels.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== How It Works Section ==================== -->
+        <section id="how-it-works" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center mx-auto mb-5">
+                    <span class="section-tag">Simple Workflow</span>
+                    <h2 class="section-title mt-2">How Read2Recall Works</h2>
+                    <p class="section-subtitle">
+                        Go from raw study material to confident exam readiness in five structured steps.
+                    </p>
+                </div>
+
+                <div class="row g-4 justify-content-center workflow-row">
+                    <!-- Step 1 -->
+                    <div class="col-12 col-sm-6 col-lg">
+                        <div class="step-card h-100 p-4 text-center">
+                            <div class="step-number mx-auto mb-3">1</div>
+                            <h3 class="step-title">Upload Document</h3>
+                            <p class="step-text mb-0">
+                                Add your PDFs, lecture notes, or study documents to start a session.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="col-12 col-sm-6 col-lg">
+                        <div class="step-card h-100 p-4 text-center">
+                            <div class="step-number mx-auto mb-3">2</div>
+                            <h3 class="step-title">Generate Learning Map</h3>
+                            <p class="step-text mb-0">
+                                AI structures your material into a clear, connected topic roadmap.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="col-12 col-sm-6 col-lg">
+                        <div class="step-card h-100 p-4 text-center">
+                            <div class="step-number mx-auto mb-3">3</div>
+                            <h3 class="step-title">Learn &amp; Recall</h3>
+                            <p class="step-text mb-0">
+                                Study each concept and test your memory with active recall prompts.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="col-12 col-sm-6 col-lg">
+                        <div class="step-card h-100 p-4 text-center">
+                            <div class="step-number mx-auto mb-3">4</div>
+                            <h3 class="step-title">Get Feedback</h3>
+                            <p class="step-text mb-0">
+                                Receive AI-powered answer evaluations and targeted revision hints.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="col-12 col-sm-6 col-lg">
+                        <div class="step-card h-100 p-4 text-center">
+                            <div class="step-number mx-auto mb-3">5</div>
+                            <h3 class="step-title">Track Progress</h3>
+                            <p class="step-text mb-0">
+                                Earn XP, maintain streaks, and watch your mastery grow over time.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="site-footer py-4">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
+                <div>
+                    <span class="fw-bold text-white fs-5">Read2Recall</span>
+                    <span class="footer-divider mx-2 d-none d-sm-inline">&bull;</span>
+                    <span class="d-block d-sm-inline footer-tagline">
+                        AI-Powered Gamified Active Recall Learning System
+                    </span>
+                </div>
+                <div class="footer-note">
+                    Final-Year Diploma Project
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== Start Learning Preview Modal ==================== -->
+    <!-- Placeholder modal for the landing page until backend/auth modules are added -->
+    <div class="modal fade" id="startLearningModal" tabindex="-1" aria-labelledby="startLearningModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header border-bottom-0 pb-0">
+                    <h5 class="modal-title fw-bold text-navy" id="startLearningModalLabel">
+                        Welcome to Read2Recall
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-secondary">
+                    <p class="mb-2">
+                        The document upload, AI learning map generator, and active recall workspace are currently under development.
+                    </p>
+                    <p class="mb-0 small">
+                        Explore the <strong>Features</strong> and <strong>How It Works</strong> sections on this page to preview the planned learning flow.
+                    </p>
+                </div>
+                <div class="modal-footer border-top-0 pt-0">
+                    <a href="#how-it-works" class="btn btn-outline-navy btn-sm" data-bs-dismiss="modal" id="modalHowItWorksBtn">
+                        View Workflow
+                    </a>
+                    <a href="login.html" class="btn btn-outline-navy btn-sm">
+                        Login
+                    </a>
+                    <a href="register.html" class="btn btn-primary-custom btn-sm">
+                        Create Account
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"
+    ></script>
+
+    <!-- Custom Script (relative path for XAMPP localhost) -->
+    <script src="js/script.js"></script>
+</body>
+</html>
